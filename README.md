@@ -78,7 +78,7 @@ The website uses CSS media queries and flexible layouts to adapt to different sc
 
 ## 👩‍💻 Author
 
-**Name:** Your Name
+**Name:** Vaishnavi Ghodake
 
 **Internship:** CodeOrbit Tech — Full Stack Development Internship
 
